@@ -1,0 +1,40 @@
+{
+  "baseline_overrides": {
+    "CCA-SSG": {
+      "amazon-ratings": {
+        "2": "R",
+        "3": "R",
+        "4": "R"
+      }
+    },
+    "GraphMAE": {
+      "amazon-ratings": {
+        "2": "R",
+        "3": "R",
+        "4": "R"
+      }
+    },
+    "GraphMAE2": {
+      "actor": {
+        "4": "R"
+      },
+      "roman-empire": {
+        "2": "R",
+        "3": "R",
+        "4": "R"
+      },
+      "amazon-ratings": {
+        "2": "E",
+        "3": "E",
+        "4": "E"
+      }
+    },
+    "GraphACL": {
+      "roman-empire": {
+        "2": "E",
+        "3": "E",
+        "4": "E"
+      }
+    }
+  }
+}

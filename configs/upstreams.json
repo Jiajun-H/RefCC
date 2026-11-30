@@ -1,0 +1,313 @@
+{
+  "BGRL": {
+    "repository": "https://github.com/nerdslab/bgrl",
+    "commit": "60f9f19ad0598f9163ad70ebbde3e7297760901e",
+    "files": {
+      "bgrl.py": "70dc6b18bba21e2e9e94caba2e7924a3361ed2e0eaab77a99f4d41bd80edd8b6",
+      "models.py": "d3c86224ed51b2d4e2202fd768d005de764c5a2f033c66f22d3f1955fb25e439",
+      "predictors.py": "a1a864d141586c49b2100fb6e50092dbe136ee1d05e114f907e9c440177636ee",
+      "scheduler.py": "24b87650937371a4cf3fd62b15bc8b0aec4fb5f991efaf127a8ba3905849665d"
+    },
+    "distribution": "bundled",
+    "license": "Apache-2.0"
+  },
+  "CCA-SSG": {
+    "repository": "https://github.com/hengruizhang98/CCA-SSG",
+    "commit": "ce5b2c0ad4f05811008559f66e5e114dbd71a82b",
+    "files": {
+      "cca_model.py": "94260e2f328283409a87f6a970e2eac649596fc4b76660f98fce3ef5d7de834e"
+    },
+    "distribution": "bundled",
+    "license": "Apache-2.0"
+  },
+  "DGMAE": {
+    "repository": "https://github.com/zhengziyu77/DGMAE",
+    "commit": "0e770864b5283b01e2597d6f092e8a812aa5031a",
+    "files": {
+      "cluster.py": "236e9ad5c713e8794490bde9405bb328446eb7fa39c4f4cc2ac3b99134d01d68",
+      "kmeans.py": "05f2c6bc541e4e91a0f412afd979ce24563b07c10b2c2d4ee5a2d8867bd743ab",
+      "main_cl.py": "10b2149e04d8f5a77dd7a055b32821dd9f28c827ca478140fe3d0a6dafdbd547",
+      "main_graph.py": "aa0fe52559ae382b801862fddef59e5815497e7122b2de648d1d931722eb58ef",
+      "main_inductive.py": "5cf724f4dd252b50a7a3189fa66d857fa675df6d481b1482efd31968af81d292",
+      "main_transductive.py": "4d1536799a7d160b03db8e2b30d5c5cf59435ee3fb3b9380a3c54a261a9ae8ca",
+      "graphmae/evaluation.py": "f7131c96b348f8d4e8a188343090a947e7879d3dd9a1cce127d3be439aa77086",
+      "graphmae/utils.py": "9e3d6d131daa66ca876d214200a159bb69231266d9f7111eed653b322d122c2b",
+      "graphmae/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "graphmae/datasets/data_util.py": "4f3530fedc77ff000b38dd7c8839fc9434e6a013db7f57cd208beac7a03c41a5",
+      "graphmae/datasets/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "graphmae/models/dot_gat.py": "4ea04c69940d533222820f0283a9a006532628e9f8d3b67d505bcaf2cf3da0ac",
+      "graphmae/models/edcoder.py": "fd5798b092c927383b1e3a72f28662690259d93d266095d83b0b07befb200e1a",
+      "graphmae/models/gat.py": "4b6cad24b54b4242cec4c161828b96ea63ed52ad92b2ceae57f7a328c560ffe8",
+      "graphmae/models/gcn.py": "db2384580153d47e68bb6031272beb2da0e8bbc249c6077a1e1955830cae5a9c",
+      "graphmae/models/gin.py": "a3a2515227d3876869ebb3d985b34e4d9a44e3583832e9ad2f5845129ecbc932",
+      "graphmae/models/loss_func.py": "85733a7775488bb189dbc123ab3c403f391281d96fe10360ee3dfebe88b4eefc",
+      "graphmae/models/__init__.py": "80e0b42384e0488f9d61c3d76ff790a84850b05a845c0ebb203b77ced5b38e6c"
+    },
+    "distribution": "upstream",
+    "source_files": {
+      "cluster.py": {
+        "path": "cluster.py",
+        "sha256": "236e9ad5c713e8794490bde9405bb328446eb7fa39c4f4cc2ac3b99134d01d68",
+        "newline": "crlf"
+      },
+      "kmeans.py": {
+        "path": "kmeans.py",
+        "sha256": "05f2c6bc541e4e91a0f412afd979ce24563b07c10b2c2d4ee5a2d8867bd743ab",
+        "newline": "crlf"
+      },
+      "main_cl.py": {
+        "path": "main_cl.py",
+        "sha256": "10b2149e04d8f5a77dd7a055b32821dd9f28c827ca478140fe3d0a6dafdbd547",
+        "newline": "crlf"
+      },
+      "main_graph.py": {
+        "path": "main_graph.py",
+        "sha256": "aa0fe52559ae382b801862fddef59e5815497e7122b2de648d1d931722eb58ef",
+        "newline": "raw"
+      },
+      "main_inductive.py": {
+        "path": "main_inductive.py",
+        "sha256": "5cf724f4dd252b50a7a3189fa66d857fa675df6d481b1482efd31968af81d292",
+        "newline": "raw"
+      },
+      "main_transductive.py": {
+        "path": "main_transductive.py",
+        "sha256": "4d1536799a7d160b03db8e2b30d5c5cf59435ee3fb3b9380a3c54a261a9ae8ca",
+        "newline": "raw"
+      },
+      "graphmae/evaluation.py": {
+        "path": "graphmae/evaluation.py",
+        "sha256": "f7131c96b348f8d4e8a188343090a947e7879d3dd9a1cce127d3be439aa77086",
+        "newline": "raw"
+      },
+      "graphmae/utils.py": {
+        "path": "graphmae/utils.py",
+        "sha256": "9e3d6d131daa66ca876d214200a159bb69231266d9f7111eed653b322d122c2b",
+        "newline": "raw"
+      },
+      "graphmae/__init__.py": {
+        "path": "graphmae/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "newline": "raw"
+      },
+      "graphmae/datasets/data_util.py": {
+        "path": "graphmae/datasets/data_util.py",
+        "sha256": "4f3530fedc77ff000b38dd7c8839fc9434e6a013db7f57cd208beac7a03c41a5",
+        "newline": "raw"
+      },
+      "graphmae/datasets/__init__.py": {
+        "path": "graphmae/datasets/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "newline": "raw"
+      },
+      "graphmae/models/dot_gat.py": {
+        "path": "graphmae/models/dot_gat.py",
+        "sha256": "4ea04c69940d533222820f0283a9a006532628e9f8d3b67d505bcaf2cf3da0ac",
+        "newline": "raw"
+      },
+      "graphmae/models/edcoder.py": {
+        "path": "graphmae/models/edcoder.py",
+        "sha256": "fd5798b092c927383b1e3a72f28662690259d93d266095d83b0b07befb200e1a",
+        "newline": "raw"
+      },
+      "graphmae/models/gat.py": {
+        "path": "graphmae/models/gat.py",
+        "sha256": "4b6cad24b54b4242cec4c161828b96ea63ed52ad92b2ceae57f7a328c560ffe8",
+        "newline": "raw"
+      },
+      "graphmae/models/gcn.py": {
+        "path": "graphmae/models/gcn.py",
+        "sha256": "db2384580153d47e68bb6031272beb2da0e8bbc249c6077a1e1955830cae5a9c",
+        "newline": "raw"
+      },
+      "graphmae/models/gin.py": {
+        "path": "graphmae/models/gin.py",
+        "sha256": "a3a2515227d3876869ebb3d985b34e4d9a44e3583832e9ad2f5845129ecbc932",
+        "newline": "raw"
+      },
+      "graphmae/models/loss_func.py": {
+        "path": "graphmae/models/loss_func.py",
+        "sha256": "85733a7775488bb189dbc123ab3c403f391281d96fe10360ee3dfebe88b4eefc",
+        "newline": "raw"
+      },
+      "graphmae/models/__init__.py": {
+        "path": "graphmae/models/__init__.py",
+        "sha256": "80e0b42384e0488f9d61c3d76ff790a84850b05a845c0ebb203b77ced5b38e6c",
+        "newline": "raw"
+      }
+    }
+  },
+  "GRACE": {
+    "repository": "https://github.com/CRIPAC-DIG/GRACE",
+    "commit": "b3b5ac3fcbaabbb50e8bd69a075b46cd82a50378",
+    "files": {
+      "model.py": "8d3eec71be52e22f503078593a7f7a3fdbbc36acd8e1f57a5041eea69812aabf"
+    },
+    "distribution": "bundled",
+    "license": "Apache-2.0"
+  },
+  "GraphACL": {
+    "repository": "https://github.com/tengxiao1/GraphACL",
+    "commit": "c3aa4b2ba8b901c630140c7ab689a8cb4a693457",
+    "files": {
+      "hete/dataset.py": "6187e18991beac8a285b0e890910d92a3561eb39755ca3d769110a5676cca2fa",
+      "hete/layers.py": "e59683d309bcc15081ecfce763bd2d0f87eecf937cb58d34e500e4aba04eda6c",
+      "hete/main.py": "887e990b2009ec1187f028634aefe08a9d4e530f01cdbaea1782ecb4996d8733",
+      "hete/model.py": "ea1d8a80c33dd0c40b7d33393916c8beb78455e333f25a4a0ea852256c659060",
+      "homo/main.py": "49653e2b896ef50225639b4cb010247f00bb4347763912bf2e3717e72953f567",
+      "homo/model.py": "e41c15aa24affce01e029fd056045d94d672068d192d8b6cb35fe4708e090ea6",
+      "homo/utils.py": "c0d203fa1ddf1ec88eef3cdc8d53d126d97287bd828a99384d767f6d27398908",
+      "hete/utils.py": "25359eaa436af066f078dc536a8150f8438100196e812128c8436388bbf32729"
+    },
+    "distribution": "upstream",
+    "source_files": {
+      "hete/dataset.py": {
+        "path": "hete/dataset.py",
+        "sha256": "6187e18991beac8a285b0e890910d92a3561eb39755ca3d769110a5676cca2fa",
+        "newline": "crlf"
+      },
+      "hete/layers.py": {
+        "path": "hete/layers.py",
+        "sha256": "e59683d309bcc15081ecfce763bd2d0f87eecf937cb58d34e500e4aba04eda6c",
+        "newline": "crlf"
+      },
+      "hete/main.py": {
+        "path": "hete/main.py",
+        "sha256": "887e990b2009ec1187f028634aefe08a9d4e530f01cdbaea1782ecb4996d8733",
+        "newline": "crlf"
+      },
+      "hete/model.py": {
+        "path": "hete/model.py",
+        "sha256": "ea1d8a80c33dd0c40b7d33393916c8beb78455e333f25a4a0ea852256c659060",
+        "newline": "crlf"
+      },
+      "homo/main.py": {
+        "path": "homo/main.py",
+        "sha256": "49653e2b896ef50225639b4cb010247f00bb4347763912bf2e3717e72953f567",
+        "newline": "crlf"
+      },
+      "homo/model.py": {
+        "path": "homo/model.py",
+        "sha256": "e41c15aa24affce01e029fd056045d94d672068d192d8b6cb35fe4708e090ea6",
+        "newline": "crlf"
+      },
+      "homo/utils.py": {
+        "path": "homo/utils.py",
+        "sha256": "c0d203fa1ddf1ec88eef3cdc8d53d126d97287bd828a99384d767f6d27398908",
+        "newline": "crlf"
+      },
+      "hete/utils.py": {
+        "path": "hete/utils.py",
+        "sha256": "25359eaa436af066f078dc536a8150f8438100196e812128c8436388bbf32729",
+        "newline": "crlf"
+      }
+    }
+  },
+  "GraphMAE": {
+    "repository": "https://github.com/THUDM/GraphMAE",
+    "commit": "b14f080c919257b495e3cb6474286d5252d6a635",
+    "files": {
+      "graphmae/utils.py": "185b04bd8a8de774248136bd0e99236a5fb525fbefa57f22bfbac36d8b73a029",
+      "graphmae/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "graphmae/models/dot_gat.py": "ee32056bce38aff6e5825357babacc8c10f1ce74748e2a9779a322cce5fe13e3",
+      "graphmae/models/edcoder.py": "5c64320af0f6787f10c23b3f3ae49e230461b325ec4043898ee21d2d33719844",
+      "graphmae/models/gat.py": "a396fe887b17c4bae7fd4b71d162666c6ff6cbd2027ae2d68662e71fdbf74494",
+      "graphmae/models/gcn.py": "740b39fad2489742d1b832e0bf25f10079e8551828b605db4a125b517d313abc",
+      "graphmae/models/gin.py": "5db1d62aac8fb5fe2b20fa4a5a4af9febb13bc56566ece0988441082a0547b92",
+      "graphmae/models/loss_func.py": "5b253988f3f5836595eb725c241981775861fc4af52e5a5f3be705363bb8f74b",
+      "graphmae/models/__init__.py": "85099508a376dd2798bc3cc16f60877b74499812a454b9868aa6ef1d90f88f6e"
+    },
+    "distribution": "bundled",
+    "license": "MIT"
+  },
+  "GraphMAE2": {
+    "repository": "https://github.com/THUDM/GraphMAE2",
+    "commit": "bc473e8b750d6e90b7cba1c6bb20d858f617d90c",
+    "files": {
+      "models/edcoder.py": "d320bb5d08032376442d1ec8e16ff6e6d1fe960c7700fceb600221a89f817053",
+      "models/gat.py": "548f62336cf8c9f8d8cbb8f571320e50dc10c8e0a6844a6a2f656d535d8eed6f",
+      "models/loss_func.py": "5b50df20d81bb5f20af58168386fb8b355217bdea2e349d0d7b68a16c8d4c7b0",
+      "models/__init__.py": "b988bd72f07ac96dbc2f818b9691f76aff4a60c048b49e576de1ae1a12d27585"
+    },
+    "distribution": "bundled",
+    "license": "MIT"
+  },
+  "HLCL": {
+    "repository": "https://github.com/BigML-CS-UCLA/HLCL",
+    "commit": "ae499562741ff249113e26fa83d91a8d02c20346",
+    "files": {
+      "HLCL/augmentation.py": "715d8d3ec4642d3c79dbb5a39789c13b6341da07a35032f7772323e073fefc70",
+      "HLCL/data.py": "22d09926b6d6f63a01f50401062bbd9c442e20eba53bd4b6b12a3db0c41d592a",
+      "HLCL/evaluator.py": "e66e9525a3398ce9f767e053d3a3de5d668fca92dcf60d63b288b4db8dc654dc",
+      "HLCL/models.py": "eaf0ec940b6f9be38214a990b13635bfe785f2d10f5276637286a4e277fb00e8",
+      "HLCL/utils.py": "8fda6ff22a6b8c7fc6e501177b077b3987b9fc495909819a1f66c0a200f90748",
+      "HLCL.py": "c459286ba0e73a38c0902d1193e4334f6061d356853e8d0dc067dbe15e647d98"
+    },
+    "distribution": "upstream",
+    "source_files": {
+      "HLCL/augmentation.py": {
+        "path": "HLCL/augmentation.py",
+        "sha256": "715d8d3ec4642d3c79dbb5a39789c13b6341da07a35032f7772323e073fefc70",
+        "newline": "crlf"
+      },
+      "HLCL/data.py": {
+        "path": "HLCL/data.py",
+        "sha256": "22d09926b6d6f63a01f50401062bbd9c442e20eba53bd4b6b12a3db0c41d592a",
+        "newline": "crlf"
+      },
+      "HLCL/evaluator.py": {
+        "path": "HLCL/evaluator.py",
+        "sha256": "e66e9525a3398ce9f767e053d3a3de5d668fca92dcf60d63b288b4db8dc654dc",
+        "newline": "raw"
+      },
+      "HLCL/models.py": {
+        "path": "HLCL/models.py",
+        "sha256": "eaf0ec940b6f9be38214a990b13635bfe785f2d10f5276637286a4e277fb00e8",
+        "newline": "crlf"
+      },
+      "HLCL/utils.py": {
+        "path": "HLCL/utils.py",
+        "sha256": "8fda6ff22a6b8c7fc6e501177b077b3987b9fc495909819a1f66c0a200f90748",
+        "newline": "crlf"
+      },
+      "HLCL.py": {
+        "path": "HLCL.py",
+        "sha256": "c459286ba0e73a38c0902d1193e4334f6061d356853e8d0dc067dbe15e647d98",
+        "newline": "crlf"
+      }
+    }
+  },
+  "PolyGCL": {
+    "repository": "https://github.com/ChenJY-Count/PolyGCL",
+    "commit": "ec246bc176d0a0a8978461be13d70a32a8aedadd",
+    "files": {
+      "ChebnetII_pro.py": "53bab9f66948a916c04de45b1be7dec555d2564ff403be57eba5da66b493eeac",
+      "model.py": "8ed1ef7c9f52cbecf65b5b2cf56118ff6e364249bc91a61b55b0590a8afad1e2",
+      "training.py": "f83e3fd3a144f717455a8492aebcd3c4ae628be61b85381b3def37099bff0fae",
+      "utils.py": "8110d7dc1a21be8c3dbab76cf78fc9ebfc90c0f23306ee5864237ff14fcaed90"
+    },
+    "distribution": "upstream",
+    "source_files": {
+      "ChebnetII_pro.py": {
+        "path": "ChebnetII_pro.py",
+        "sha256": "53bab9f66948a916c04de45b1be7dec555d2564ff403be57eba5da66b493eeac",
+        "newline": "raw"
+      },
+      "model.py": {
+        "path": "model.py",
+        "sha256": "8ed1ef7c9f52cbecf65b5b2cf56118ff6e364249bc91a61b55b0590a8afad1e2",
+        "newline": "raw"
+      },
+      "training.py": {
+        "path": "training.py",
+        "sha256": "f83e3fd3a144f717455a8492aebcd3c4ae628be61b85381b3def37099bff0fae",
+        "newline": "raw"
+      },
+      "utils.py": {
+        "path": "utils.py",
+        "sha256": "8110d7dc1a21be8c3dbab76cf78fc9ebfc90c0f23306ee5864237ff14fcaed90",
+        "newline": "raw"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "branch_dim": 128,
+  "epochs": 300,
+  "degree": 10,
+  "gpr_alpha": 0.1,
+  "seeds": [
+    2,
+    3,
+    4
+  ],
+  "attribute_pretrain": {
+    "epochs": 300,
+    "feature_drop": 0.1,
+    "decorrelation_weight": 0.001,
+    "lr": 0.001,
+    "weight_decay": 0.0
+  },
+  "objective": {
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "mask_rate": 0.5,
+    "remask_rate": 0.5,
+    "num_remasking": 3,
+    "sce_gamma": 2.0,
+    "latent_gamma": 1.0,
+    "latent_weight": 1.0,
+    "momentum": 0.996,
+    "feature_drop": 0.2,
+    "attention_drop": 0.1
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "actor/film_split_0.6_0.2_0.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/film_split_0.6_0.2_0.npz",
+    "sha256": "4505a41d4e90abd94d1ec22571ce528b09ad7cf20d87f764aebd4177590767f5"
+  },
+  "actor/film_split_0.6_0.2_1.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/film_split_0.6_0.2_1.npz",
+    "sha256": "1871b0d24e3977c41e378fd24acc8025b63f86b77739be77a5b558d1287f207d"
+  },
+  "actor/film_split_0.6_0.2_2.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/film_split_0.6_0.2_2.npz",
+    "sha256": "d26680e911ef3ecc9fc2a26d90c9d35028c63aadd7a5aea774649d1496c282cb"
+  },
+  "actor/film_split_0.6_0.2_3.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/film_split_0.6_0.2_3.npz",
+    "sha256": "6755ad5f6a0be8594b344af3d2261eed935b83b73c4d70136e1a7beea7f78cb0"
+  },
+  "actor/film_split_0.6_0.2_4.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/film_split_0.6_0.2_4.npz",
+    "sha256": "328fdca62b25074f21f2922518e042f24b3b8a1fc378f9dfb2cae36439aed902"
+  },
+  "actor/film_split_0.6_0.2_5.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/film_split_0.6_0.2_5.npz",
+    "sha256": "5b3161a8dc8de4b2e651ebd56d68e768d1377044895b325566117fe26ab81cb7"
+  },
+  "actor/film_split_0.6_0.2_6.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/film_split_0.6_0.2_6.npz",
+    "sha256": "e251b38abd4d7931b5e9ae5aba99dcdf87f0be283bdf6e65421274a1c9ef1df6"
+  },
+  "actor/film_split_0.6_0.2_7.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/film_split_0.6_0.2_7.npz",
+    "sha256": "12164ef9f5620a2f12a387f4f2b8636859d42201101d6d32829ade62d5a98326"
+  },
+  "actor/film_split_0.6_0.2_8.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/film_split_0.6_0.2_8.npz",
+    "sha256": "405cd1f7f631f678119f8bf2405809e86614d532985beb59566fcf95abd35b3f"
+  },
+  "actor/film_split_0.6_0.2_9.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/film_split_0.6_0.2_9.npz",
+    "sha256": "505691c5d41bb37b20d085415dcdde2e8e68b5bc4e1feb2c0e361308002012bb"
+  },
+  "actor/out1_graph_edges.txt": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/new_data/film/out1_graph_edges.txt",
+    "sha256": "997cdce67ea9c29257d3ffe796328391931901cf823830affa453178b60e2c3e"
+  },
+  "actor/out1_node_feature_label.txt": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/new_data/film/out1_node_feature_label.txt",
+    "sha256": "1d5cdd094f8b91e770f6decfca85b35cf42f75d1efb51055fd6af16e11820ff8"
+  },
+  "amazon-ratings/amazon_ratings.npz": {
+    "url": "https://raw.githubusercontent.com/yandex-research/heterophilous-graphs/a431395582e929d88271309716bea4fe24ce6318/data/amazon_ratings.npz",
+    "sha256": "4c3a3e3b9d9f6cba0fede4625a00aad8c5721c1a36ed771367f446763241c7dd"
+  },
+  "citeseer/citeseer_split_0.6_0.2_0.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/citeseer_split_0.6_0.2_0.npz",
+    "sha256": "31d483e4c9cbdd031c35e284fbda3935bfda6901b8618e4ef0381af5b9143582"
+  },
+  "citeseer/citeseer_split_0.6_0.2_1.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/citeseer_split_0.6_0.2_1.npz",
+    "sha256": "1e02e3220676a90715b5a868b207dc19f49e5bc13ef1e8a8c8305fb46e028659"
+  },
+  "citeseer/citeseer_split_0.6_0.2_2.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/citeseer_split_0.6_0.2_2.npz",
+    "sha256": "910ce9d1a9c12f2ce84486fa7d1953d560c2cf57f9e0c213a4ae362ca56bff77"
+  },
+  "citeseer/citeseer_split_0.6_0.2_3.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/citeseer_split_0.6_0.2_3.npz",
+    "sha256": "e8c84d2e0099b3c0d692a68126c03370579f0cd83c0dab42b25a0fb3b94cb2c6"
+  },
+  "citeseer/citeseer_split_0.6_0.2_4.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/citeseer_split_0.6_0.2_4.npz",
+    "sha256": "a45c9e6b4abe527499a1a1bf545063cdc910c82ef4676f1ef4e483bb77712c8e"
+  },
+  "citeseer/citeseer_split_0.6_0.2_5.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/citeseer_split_0.6_0.2_5.npz",
+    "sha256": "fc0f6091daab2b0f37a3522dbc60052d9bce4209e7c06482f6beb61a4ed442b9"
+  },
+  "citeseer/citeseer_split_0.6_0.2_6.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/citeseer_split_0.6_0.2_6.npz",
+    "sha256": "c99f610ff84bf5f5c3fe71b548c3cdf9c9bf02185d0152432b290877df1c4a3b"
+  },
+  "citeseer/citeseer_split_0.6_0.2_7.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/citeseer_split_0.6_0.2_7.npz",
+    "sha256": "26bb7e5ea3aed014df5765af845fae70db9cdbb8875c46fc89cc4d6d042fb182"
+  },
+  "citeseer/citeseer_split_0.6_0.2_8.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/citeseer_split_0.6_0.2_8.npz",
+    "sha256": "f8efadce7a3732ac39ec6625f591c9ed0b4222d95257f25f2a05ad5518e4a7eb"
+  },
+  "citeseer/citeseer_split_0.6_0.2_9.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/citeseer_split_0.6_0.2_9.npz",
+    "sha256": "d9e586dad1886b3e1fdf3999140a192bb0cacea67c7849262ec862b8e7286cdf"
+  },
+  "citeseer/ind.citeseer.allx": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.citeseer.allx",
+    "sha256": "2ac30345d95c9ec933a817ee0bdd6a5f077f8c184a20e696910192d534414668"
+  },
+  "citeseer/ind.citeseer.ally": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.citeseer.ally",
+    "sha256": "f704b2d986dde6c2669934de1f3ae5696a6cf9455c0f6b2646a2d135ea0a1c95"
+  },
+  "citeseer/ind.citeseer.graph": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.citeseer.graph",
+    "sha256": "d79a4ef9d3e7169aee8946145f6b7306e35bc79bffad26346cfb94e10e9912a7"
+  },
+  "citeseer/ind.citeseer.test.index": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.citeseer.test.index",
+    "sha256": "2af990671580b6b2df5d158d1038f8292e30c9cd821b5453f399659b25b723d4"
+  },
+  "citeseer/ind.citeseer.tx": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.citeseer.tx",
+    "sha256": "539a8906a2da97628d212f2fdd668c109a8b3f0d36574b59e5d3fd5b5303da21"
+  },
+  "citeseer/ind.citeseer.ty": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.citeseer.ty",
+    "sha256": "55e5bd1ba1e733a04598753ad1a8d57957f4b8f89e74519f41f4f4938767e4ce"
+  },
+  "citeseer/ind.citeseer.x": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.citeseer.x",
+    "sha256": "d20de19150741e555de0ed037195630fc194114ebc7fd72ced62810148aa22f6"
+  },
+  "citeseer/ind.citeseer.y": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.citeseer.y",
+    "sha256": "8ba87e515d8e3ee3cf52f6d2c5b86aa73f11ecad825a808455209ec26cd54924"
+  },
+  "cora/cora_split_0.6_0.2_0.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/cora_split_0.6_0.2_0.npz",
+    "sha256": "619931e6c3f0248bf9c7b6be24680a0a617bcfaba661cb0d7afaee8e18a74a51"
+  },
+  "cora/cora_split_0.6_0.2_1.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/cora_split_0.6_0.2_1.npz",
+    "sha256": "d24be667034cb15a55bbf512dbae07b39c758eed66a9ba27106fa795422fe11c"
+  },
+  "cora/cora_split_0.6_0.2_2.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/cora_split_0.6_0.2_2.npz",
+    "sha256": "811fb695c4c9ab0a53ab3a665bf4232652a08a6e38faac5b43a7da43a8454b74"
+  },
+  "cora/cora_split_0.6_0.2_3.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/cora_split_0.6_0.2_3.npz",
+    "sha256": "9d9c19d88a689b76a4b97e8694ef8d20cb0f1b192bbd05a0d5649c91f0cb6ef4"
+  },
+  "cora/cora_split_0.6_0.2_4.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/cora_split_0.6_0.2_4.npz",
+    "sha256": "3040b6bc0ddfff3757d55f514becf0b1b6b2e382114bfb0bc900dbcbb58fca17"
+  },
+  "cora/cora_split_0.6_0.2_5.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/cora_split_0.6_0.2_5.npz",
+    "sha256": "52373862971060e366829930332acabaa90cc6f41019c52bf6c92e4c22f8f093"
+  },
+  "cora/cora_split_0.6_0.2_6.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/cora_split_0.6_0.2_6.npz",
+    "sha256": "07847ea94e8b19970cf86731f19869aac0c56310d27f687d0feb9553d7525dd6"
+  },
+  "cora/cora_split_0.6_0.2_7.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/cora_split_0.6_0.2_7.npz",
+    "sha256": "262573079c8b1f4bc043d32edd3d23a6c36f1d7258efe60c11a6197ba0eee560"
+  },
+  "cora/cora_split_0.6_0.2_8.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/cora_split_0.6_0.2_8.npz",
+    "sha256": "d6c6a2163aeadd103ae386e800e473d2388da866f3f464199180d9b0e2f7d6cc"
+  },
+  "cora/cora_split_0.6_0.2_9.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/cora_split_0.6_0.2_9.npz",
+    "sha256": "9d236d0cf723871d88dea567afe92d50c11d0ffba280349a5cc7f5f2ea42202f"
+  },
+  "cora/ind.cora.allx": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.cora.allx",
+    "sha256": "9419ba2f26f5c35243db64aba110e0f35a04851609e0dc5433450676ca6b8543"
+  },
+  "cora/ind.cora.ally": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.cora.ally",
+    "sha256": "2b998f5cc7fedc86e7f97ca2498f47a1ffc1462c29e2d578b23bf3f62b6e7d71"
+  },
+  "cora/ind.cora.graph": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.cora.graph",
+    "sha256": "58f13302f39dde8852dad6fe6d15b89b077b6d7f837626bce671ef80344b383d"
+  },
+  "cora/ind.cora.test.index": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.cora.test.index",
+    "sha256": "297ce89af2b51a6a194181c7dbe1796c6a1cf9cd9349a88383b1b1e227867875"
+  },
+  "cora/ind.cora.tx": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.cora.tx",
+    "sha256": "b9afbaa4a400df991f6f02ef677e1e44da55ffc04801fd02f9e673987829226a"
+  },
+  "cora/ind.cora.ty": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.cora.ty",
+    "sha256": "41f5ac76596a1699cc33f53084a2419e92961c42bb75f36fc38e616d348532ad"
+  },
+  "cora/ind.cora.x": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.cora.x",
+    "sha256": "23cfa55d91c6f624233f5eb7b6e3f141f1bd2b2ae39608a63cf5d084bb27baab"
+  },
+  "cora/ind.cora.y": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.cora.y",
+    "sha256": "94465c14eb53e04ca262198dcbb2521ee8af60fb3f3d546cd6ca24a511b0e7d1"
+  },
+  "pubmed/ind.pubmed.allx": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.pubmed.allx",
+    "sha256": "508e538e2abdccdd54c4d3e9f49d638b4af7107d85845f66ddea5a5152658b7e"
+  },
+  "pubmed/ind.pubmed.ally": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.pubmed.ally",
+    "sha256": "0c37bbe3b5014ec365e9d393cf4791925e5ed94fb194305d74f064a8d7b50f0e"
+  },
+  "pubmed/ind.pubmed.graph": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.pubmed.graph",
+    "sha256": "5b89f0036ca22909471f1e6558eb42fa06e0c730a577bde5b058b40638f81dc9"
+  },
+  "pubmed/ind.pubmed.test.index": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.pubmed.test.index",
+    "sha256": "b101d421688bbaecbd82e8a18f1e282378d6830f3a37666f28ebc47f844341b5"
+  },
+  "pubmed/ind.pubmed.tx": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.pubmed.tx",
+    "sha256": "4eb5f5d0f30f26497eb0ac6ac9719d09c67e284f1ed0385c93f3ef27a671da3d"
+  },
+  "pubmed/ind.pubmed.ty": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.pubmed.ty",
+    "sha256": "ee2e0d4819d9fbcc403689c3bf2e49face401b605932f093bc58ab6461130fdd"
+  },
+  "pubmed/ind.pubmed.x": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.pubmed.x",
+    "sha256": "fbe9cb5c47200d1b7769a26e579be3b7130b556831f9d850e77c4c74f2599b33"
+  },
+  "pubmed/ind.pubmed.y": {
+    "url": "https://raw.githubusercontent.com/kimiyoung/planetoid/af6abf468a772cc055bec88c52e4d6f51b7c37e3/data/ind.pubmed.y",
+    "sha256": "e6c807633307a07ed659249006536a147c7999c797f11a2560752990181b41b3"
+  },
+  "pubmed/pubmed_split_0.6_0.2_0.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/pubmed_split_0.6_0.2_0.npz",
+    "sha256": "a15825b5bf77ffd2e9179e354f455bb9a6f8c4886cb28796688a38d45d75bdc9"
+  },
+  "pubmed/pubmed_split_0.6_0.2_1.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/pubmed_split_0.6_0.2_1.npz",
+    "sha256": "51f2349156410d851859ff4858ecd401d05d024f1a3936250dd8e844a6fd527b"
+  },
+  "pubmed/pubmed_split_0.6_0.2_2.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/pubmed_split_0.6_0.2_2.npz",
+    "sha256": "d94a2a3d607f23d7dc88dabb966db7c7da187e0a2af3c848d88ab0c5452c4a2b"
+  },
+  "pubmed/pubmed_split_0.6_0.2_3.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/pubmed_split_0.6_0.2_3.npz",
+    "sha256": "62c389ddac567fcd25654db846fc693973c69cddf083f5495d33b592a768515e"
+  },
+  "pubmed/pubmed_split_0.6_0.2_4.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/pubmed_split_0.6_0.2_4.npz",
+    "sha256": "3b2bbeb2f4bbee257bb4c626c15c3e3dd0e9da6ed23bf16f6ac520b95e18f84d"
+  },
+  "pubmed/pubmed_split_0.6_0.2_5.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/pubmed_split_0.6_0.2_5.npz",
+    "sha256": "23aea01576f71aa165cd70564fb53b3f158d1ff71c1227e062797870fe130551"
+  },
+  "pubmed/pubmed_split_0.6_0.2_6.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/pubmed_split_0.6_0.2_6.npz",
+    "sha256": "9122bd4e8e42cab8d33e952693d18d0f49c5f11327b922baefb81228ee903c44"
+  },
+  "pubmed/pubmed_split_0.6_0.2_7.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/pubmed_split_0.6_0.2_7.npz",
+    "sha256": "958706e960939c716a5204671c08399864600ce82094755b2e61975137ccfae9"
+  },
+  "pubmed/pubmed_split_0.6_0.2_8.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/pubmed_split_0.6_0.2_8.npz",
+    "sha256": "764dd33802022d7ab2595f08f21b424e83007aceeb5f85c9403c74bf791f56f6"
+  },
+  "pubmed/pubmed_split_0.6_0.2_9.npz": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/splits/pubmed_split_0.6_0.2_9.npz",
+    "sha256": "b9d4b4362fc02751c168f68f4120ab2fb516f4c84d447571653f1cd692946a66"
+  },
+  "roman-empire/roman_empire.npz": {
+    "url": "https://raw.githubusercontent.com/yandex-research/heterophilous-graphs/a431395582e929d88271309716bea4fe24ce6318/data/roman_empire.npz",
+    "sha256": "a58ba741d123bf892fe5c872138d07463d75a2e9012360b8dd78ac2d4766d428"
+  }
+}
